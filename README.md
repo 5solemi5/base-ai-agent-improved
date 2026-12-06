@@ -1,4 +1,8 @@
-# Base AI Agent 개선 — 운영 인시던트 대응 에이전트
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/hero-dark.png"><img src="assets/readme/hero-light.png" alt="Base AI Agent 개선 — 운영 인시던트 대응 에이전트" width="100%"></picture>
+
+</div>
 
 AI 서비스 Mini-Project **과제 1번**. 제공된 Base AI Agent(`all_total_vue`)를 실행·측정해 찾은 문제를 고치고 기능을 더했다.
 같은 질문 9개로 개선 전/후를 실측했다.
